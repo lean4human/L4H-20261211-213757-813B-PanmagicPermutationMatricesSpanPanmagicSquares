@@ -24,6 +24,30 @@
           "value": "肯定答案将说明，在每个 Pólya 阶，环面上的皇后配置都能生成由四类等和条件定义的整个实向量空间。"
         }
       },
+      "review": {
+        "boundary_cases": "The order conditions exclude zero, one and multiples of two or three. Both prime and composite Pólya orders are included. Every offset, including zero, is summed modulo the order.",
+        "correspondence": {
+          "conclusion": "For each allowed order, the real span of all panmagic permutation matrices is asserted to equal the full space of real panmagic matrices.",
+          "correspondence": "The Lean common-sum predicate, the generator set using all residue permutations with that predicate, and the membership equivalence encode the definitions and equality in the frozen statement.",
+          "definitions": "Section Two gives modular indices, the standard basis convention for permutation matrices, and the common sum along rows, columns, and both wrapped diagonal families.",
+          "hypotheses": "Section Three requires an order greater than one and divisible by neither two nor three. The registered statement uses real matrix entries and real coefficients.",
+          "reviewer": "site-review-VO4YbpEy2Ndm2d0vd1XaW4dyVtUZTn3ARvsm9F0qU10",
+          "scope": "The main question in the source uses all panmagic permutation matrices. The parenthetical restriction to affine generators and the following positive-combination question impose separate conditions.",
+          "source_statement": "Section Eight, on page sixteen of the fixed preprint by Sergiy Koshkin and Jaeho Lee, asks whether panmagic permutation matrices span the whole panmagic space at Pólya orders."
+        },
+        "dependencies": "The target uses Mathlib for residues, matrices, permutations, finite sums and real submodule span. The registered affine result is related proof evidence for the prime case.",
+        "domains": "The order is natural, the two matrix indices and line offsets are residues modulo that order, and the entries, common sum and coefficients are real.",
+        "evidence": {
+          "audit_sha256": "5fa43f611a5b2a57b004cbc9eb4ddebcf95551c61935bcc6c7a456ea63f210d7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "10d4ec87924d0cbf8abbcdb5ad8dce544232262db4bbbb56028ec147fb156296"
+        },
+        "nonvacuity": "The paper constructs panmagic permutations for Pólya orders in Section Five, and constant real matrices supply panmagic matrices at every such order.",
+        "preparer": "site-publication-5acffa5845383d4dd92cf7187589bb351695e0e7",
+        "reviewer": "site-review-VO4YbpEy2Ndm2d0vd1XaW4dyVtUZTn3ARvsm9F0qU10",
+        "source_sha256": "e731bf461e2cb246556db2bf73788b1e5624ad1f4b5f85158c5fc1833f6c1e1e",
+        "target_digest": "06030fb2f192b28547839f4f0e0c8519fe3b0918752c55a566f1708224bef2f7"
+      },
       "source": {
         "authors": [
           "Sergiy Koshkin",
@@ -35,7 +59,7 @@
         "revision": "5acffa5845383d4dd92cf7187589bb351695e0e7",
         "sha256": "e731bf461e2cb246556db2bf73788b1e5624ad1f4b5f85158c5fc1833f6c1e1e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "06030fb2f192b28547839f4f0e0c8519fe3b0918752c55a566f1708224bef2f7"
     }
   }
