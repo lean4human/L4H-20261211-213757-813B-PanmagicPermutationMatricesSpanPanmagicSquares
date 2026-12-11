@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero and one are outside the domain. Divisibility excludes two, three, and four. Five is the first admissible order and twenty-five is admissible.",
+      "clause": "polya-order",
+      "conclusion": "The spanning assertion is required at each admissible order. The formula imposes no upper bound and includes composite orders.",
+      "definitions": "Section Three calls an order Pólya when it exceeds one and neither two nor three divides it.",
+      "dependencies": "The strict lower bound supplies the local nonzero order instance for the finite residue type. Two and three are checked as natural divisors.",
+      "hypotheses": "The frozen prose uses integers greater than one, which correspond exactly to the natural numbers admitted by the Lean hypotheses.",
+      "nonvacuity": "The source gives Pólya orders and panmagic permutations at those orders. Its first worked spanning case has order five.",
+      "quantifiers": "The outer quantifier ranges over every natural matrix order, and the three order conditions restrict each instance of the question.",
+      "scope_and_credit": "The order convention is in Section Three, page six, and the actual spanning question is by Sergiy Koshkin and Jaeho Lee in Section Eight, page sixteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A residue represented by zero is included on both axes. Offsets and indices wrap by modular arithmetic across the boundary.",
+      "clause": "real-residue-domain",
+      "conclusion": "A common ambient real matrix space contains the proposed span and the space defined by the four families of line sums.",
+      "definitions": "The paper uses residue classes modulo the order in Section Two. The frozen reading makes real entries and real linear combinations explicit.",
+      "dependencies": "The target uses the standard real field, finite residue type and matrix type from Mathlib, with real scalars on the span.",
+      "hypotheses": "Both indices have the same positive modulus, and each sum runs over the whole residue type. No positivity assumption is placed on real entries or coefficients.",
+      "nonvacuity": "Real constant matrices already furnish elements of the panmagic space, and Section Five gives panmagic permutations in admissible orders.",
+      "quantifiers": "For each admissible order the two axes independently range over all residues, and the final universal quantifier ranges over all real square matrices on those axes.",
+      "scope_and_credit": "The scalar field is explicit in the formalization. The Section Eight main question uses linear span, and its following paragraph separately addresses positive linear combinations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Offset zero is included in both families, and modular subtraction handles wrapped lines at every offset.",
+      "clause": "common-line-sums",
+      "conclusion": "The predicate requires the row and column sums and the two families selected by row minus column and row plus column to equal one common real sum.",
+      "definitions": "Section Two defines semimagic by common row and column sums and adds both wrapped diagonal families in Definition Two.",
+      "dependencies": "The four finite sums use the full residue type. Addition and scalar multiplication of matrices transport the common sum by the corresponding real operation.",
+      "hypotheses": "A line uses all matching entries modulo the order. The same witness is used in all four conjuncts, with no sign restriction on the witness.",
+      "nonvacuity": "The zero matrix has common sum zero. A panmagic permutation matrix has common sum one, as its row and column sums are one.",
+      "quantifiers": "For every matrix under consideration, one real witness must work for all rows, all columns, and every offset of each diagonal family.",
+      "scope_and_credit": "These are the source definitions on pages three and four. The diagonal indexing agrees with the difference and sum conditions stated there.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For orders five, seven and eleven the paper reports that all panmagic permutations are affine. For admissible orders at least thirteen it reports non-affine permutations.",
+      "clause": "all-panmagic-permutation-matrices",
+      "conclusion": "The set consists of all panmagic permutation matrices, including those from non-affine permutations when such permutations exist.",
+      "definitions": "The source matrix sends the basis vector of a column to the basis vector of its image. The transposed Lean permutation matrix has this column-input convention.",
+      "dependencies": "The target builds the set from the standard group of permutations, real permutation matrices with a transpose, and the local panmagic predicate.",
+      "hypotheses": "The generated set requires both the permutation-matrix representation and the panmagic predicate with the same four line families.",
+      "nonvacuity": "Section Five supplies a panmagic permutation by doubling the residue at each admissible order, so the generating family has members.",
+      "quantifiers": "At a fixed admissible order a generator is witnessed by a permutation of the whole residue type. Every such permutation is eligible subject to the common-sum test.",
+      "scope_and_credit": "Page sixteen asks about all panmagic permutation matrices in the main clause. The parenthetical affine question has a separate target and its own proof record.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Admissible composite orders such as twenty-five are in scope alongside primes, and the zero matrix belongs to both sides.",
+      "clause": "real-span-equality",
+      "conclusion": "The forward direction follows because the common-line-sum condition is linear. The reverse direction asks whether every real panmagic matrix belongs to the span.",
+      "definitions": "The real submodule span expresses finite real linear combinations. The predicate on the other side expresses membership in the panmagic space.",
+      "dependencies": "The frozen target uses the real submodule span and its locally defined generators. Its statement imports Mathlib and has no dependency on the related proof.",
+      "hypotheses": "The outer order restrictions are the Pólya conditions. The generating set includes every permutation matrix that satisfies the panmagic predicate.",
+      "nonvacuity": "Section Four recounts Thompson’s order-five spanning result. The fixed affine prime-order theorem also gives the full-family equality at admissible primes by inclusion.",
+      "quantifiers": "Every admissible natural order and every real matrix of that order are universally quantified. The equivalence compares membership for each matrix.",
+      "scope_and_credit": "The full-family equality is the authors’ affirmative question. Trureturing’s classification and its order-twenty-five refutation concern the affine generators, with the prime direction carrying over by inclusion.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "10d4ec87924d0cbf8abbcdb5ad8dce544232262db4bbbb56028ec147fb156296",
+  "repository": "lean4human/L4H-20261211-213757-813B-PanmagicPermutationMatricesSpanPanmagicSquares",
+  "reviewer_operation": "site-review-VO4YbpEy2Ndm2d0vd1XaW4dyVtUZTn3ARvsm9F0qU10",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section Eight on page sixteen asks the main full-family spanning question for every Pólya order. Sections Two and Three provide the precise matrix, line-sum, residue and order definitions. The anchored clauses cover the order restrictions, real scalar convention, common line-sum condition, membership in the full generating family, and both implications of the spanning equality. The parenthetical affine question and the separately discussed positive-combination problem have distinct generator or coefficient restrictions.",
+  "source_digest": "e731bf461e2cb246556db2bf73788b1e5624ad1f4b5f85158c5fc1833f6c1e1e",
+  "target_id": "proposition"
+}
