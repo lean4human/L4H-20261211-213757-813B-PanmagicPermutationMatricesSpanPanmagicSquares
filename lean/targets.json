@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-213757-813B-PanmagicPermutationMatricesSpanPanmagicSquares",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n$ be a Pólya order, so $n$ is an integer with $n>1$, $2\\nmid n$ and $3\\nmid n$. Index rows and columns by $R_n=\\mathbb{Z}/n\\mathbb{Z}$. Let $\\mathcal{M}_n$ be the space of real matrices $A=(A_{ij})_{i,j\\in R_n}$ for which one real number $s$ is the sum on every row, column, wrapped diagonal and wrapped antidiagonal.\n\n$$\n\\sum_{j\\in R_n} A_{kj} = \\sum_{i\\in R_n} A_{ik}\n= \\sum_{i\\in R_n} A_{i,i-k} = \\sum_{i\\in R_n} A_{i,k-i}\n= s \\qquad (k\\in R_n).\n$$\n\nFor each permutation $\\sigma$ of $R_n$, let $P_\\sigma$ have entry $1$ at $(i,j)$ if $i=\\sigma(j)$ and entry $0$ otherwise. Let $\\mathcal{P}_n$ be the set of all these permutation matrices that belong to $\\mathcal{M}_n$.\n\nDoes the following equality hold for every Pólya order?\n\n$$\n\\operatorname{span}_{\\mathbb{R}}(\\mathcal{P}_n) = \\mathcal{M}_n\n$$",
+          "title": "Do all panmagic permutation matrices span the panmagic space?",
+          "value": "An affirmative answer would show that toroidal queens configurations generate the entire real space defined by the four families of equal line sums in every Pólya order."
+        },
+        "zh": {
+          "statement": "设 $n$ 为 Pólya 阶，即 $n$ 是满足 $n>1$、$2\\nmid n$ 且 $3\\nmid n$ 的整数。行和列均以 $R_n=\\mathbb{Z}/n\\mathbb{Z}$ 为指标。令 $\\mathcal{M}_n$ 为所有实矩阵 $A=(A_{ij})_{i,j\\in R_n}$ 所成的空间，其中每个矩阵的每行、每列、每条循环主对角线和每条循环副对角线的和都等于同一个实数 $s$。\n\n$$\n\\sum_{j\\in R_n} A_{kj} = \\sum_{i\\in R_n} A_{ik}\n= \\sum_{i\\in R_n} A_{i,i-k} = \\sum_{i\\in R_n} A_{i,k-i}\n= s \\qquad (k\\in R_n).\n$$\n\n对 $R_n$ 的每个置换 $\\sigma$，令 $P_\\sigma$ 在位置 $(i,j)$ 的条目在 $i=\\sigma(j)$ 时为 $1$，否则为 $0$。令 $\\mathcal{P}_n$ 为这些置换矩阵中属于 $\\mathcal{M}_n$ 的全体。\n\n对每个 Pólya 阶，是否都有下列等式？\n\n$$\n\\operatorname{span}_{\\mathbb{R}}(\\mathcal{P}_n) = \\mathcal{M}_n\n$$",
+          "title": "全体泛幻置换矩阵是否张成泛幻方阵空间？",
+          "value": "肯定答案将说明，在每个 Pólya 阶，环面上的皇后配置都能生成由四类等和条件定义的整个实向量空间。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Sergiy Koshkin",
+          "Jaeho Lee"
+        ],
+        "locator": "Section Eight, PDF page sixteen, the paragraph beginning with the observation that affine panmagic permutations are a small fraction of all panmagic permutations",
+        "path": "README.md",
+        "prior_credit": "Sergiy Koshkin and Jaeho Lee posed the question about the full family. The Trureturing formalization classifies the orders in which the affine family spans and thereby establishes spanning by the full family in prime orders.",
+        "revision": "5acffa5845383d4dd92cf7187589bb351695e0e7",
+        "sha256": "e731bf461e2cb246556db2bf73788b1e5624ad1f4b5f85158c5fc1833f6c1e1e"
+      },
+      "state": "preparing",
+      "target_digest": "06030fb2f192b28547839f4f0e0c8519fe3b0918752c55a566f1708224bef2f7"
+    }
+  }
 }
